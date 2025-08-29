@@ -4,7 +4,6 @@ import { profile } from "console";
 
 // Create a client to send and receive events
 export const inngest = new Inngest({ id: "new-verse" });
-User
 // Innegest function save to user data from clerk database
 const syncUserCreation = inngest.createFunction(
     { id: 'sync-user-from-clerk' },
